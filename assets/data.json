@@ -1,0 +1,262 @@
+{
+  "site": {
+    "name": "Yash Parmar",
+    "handle": "@yash_parmar_01",
+    "location": "india",
+    "title": "Yash Parmar — Creative Portfolio",
+    "headline": "i turn ideas into visuals through branding, creative design and visual storytelling."
+  },
+  "geometry": {
+    "heroFrames": {
+      "width": 1920,
+      "height": 1080,
+      "count": 45,
+      "leftStartIndex": 10,
+      "centerIndex": 23,
+      "rightEndIndex": 36,
+      "screenQuad": {
+        "topLeft": [0.36510, 0.78889],
+        "topRight": [0.63438, 0.78889],
+        "bottomRight": [0.63438, 1.0],
+        "bottomLeft": [0.36510, 1.0]
+      }
+    },
+    "musicPlayer": {
+      "aspect": 1.7252,
+      "screen": { "x": 0.1281, "y": 0.0743, "w": 0.7417, "h": 0.3246 },
+      "wheel": { "cx": 0.499, "cy": 0.6958, "r": 0.3006 },
+      "centreButton": { "cx": 0.5021, "cy": 0.6958, "r": 0.1074 }
+    }
+  },
+  "about": {
+    "fill": {
+      "startLit": 4,
+      "pale": "#cfc0b0",
+      "ink": "#2f2729"
+    },
+    "blurb": {
+      "text": "hi, i'm yash, a creative mind who loves turning ideas into visuals. i'm a Sr. Graphic Designer focused on branding, advertising, and visual communication. from digital campaigns and social media to print media and packaging, i enjoy exploring creative ways to make brands stand out. always curious, constantly learning, and passionate about creating designs that make an impact.",
+      "tokens": [
+        { "word": "hi," },
+        { "word": "i'm" },
+        { "word": "yash", "style": "italic" },
+        { "word": ",", "noSpaceBefore": true },
+        { "icon": "avatar", "caption": "hey! that's me :)" },
+        { "word": "a" },
+        { "word": "creative", "style": "foil" },
+        { "word": "mind" },
+        { "word": "who" },
+        { "word": "loves" },
+        { "word": "turning" },
+        { "word": "ideas" },
+        { "word": "into" },
+        { "word": "visuals", "style": "italic" },
+        { "word": ".", "noSpaceBefore": true },
+        { "icon": "pen", "caption": "concepts sketched into reality" },
+        { "word": "i'm" },
+        { "word": "a" },
+        { "word": "Sr. Graphic Designer", "style": "mono" },
+        { "word": "focused" },
+        { "word": "on" },
+        { "word": "branding", "style": "italic" },
+        { "word": ",", "noSpaceBefore": true },
+        { "icon": "palette", "caption": "identity systems & bold color" },
+        { "word": "advertising" },
+        { "word": ",", "noSpaceBefore": true },
+        { "word": "and" },
+        { "word": "visual" },
+        { "word": "communication." },
+        { "word": "from" },
+        { "word": "digital" },
+        { "word": "campaigns" },
+        { "icon": "megaphone", "caption": "scroll-stopping campaigns" },
+        { "word": "and" },
+        { "word": "social" },
+        { "word": "media" },
+        { "word": "to" },
+        { "word": "print" },
+        { "word": "media" },
+        { "word": "and" },
+        { "word": "packaging", "style": "mono" },
+        { "word": ",", "noSpaceBefore": true },
+        { "icon": "package", "caption": "tactile print & packaging" },
+        { "word": "i" },
+        { "word": "enjoy" },
+        { "word": "exploring" },
+        { "word": "creative" },
+        { "word": "ways" },
+        { "word": "to" },
+        { "word": "make" },
+        { "word": "brands" },
+        { "word": "stand out", "style": "italic" },
+        { "word": ".", "noSpaceBefore": true },
+        { "word": "always" },
+        { "word": "curious," },
+        { "word": "constantly" },
+        { "word": "learning," },
+        { "word": "and" },
+        { "word": "passionate" },
+        { "word": "about" },
+        { "word": "creating" },
+        { "word": "designs" },
+        { "word": "that" },
+        { "word": "make" },
+        { "word": "an" },
+        { "word": "impact", "style": "italic" },
+        { "word": ".", "noSpaceBefore": true },
+        { "icon": "sparkle", "caption": "let's make something iconic", "links": [{ "label": "say hi below", "url": "#say-hi" }] }
+      ]
+    }
+  },
+  "showcase": {
+    "kicker": "design reels",
+    "heading": "Selected work",
+    "handle": "@yash_parmar_01",
+    "instagram": "https://instagram.com/yash_parmar_01",
+    "reels": [
+      {
+        "tag": "branding",
+        "year": "2026",
+        "title": "Brand Identity",
+        "caption": "Logo system, grid & stationery reveal",
+        "notes": "Demo artwork — replace with your MP4 in assets/reels/ and set \"video\" in assets/data.json.",
+        "video": "",
+        "poster": "assets/reels/reel-01.jpg",
+        "url": "",
+        "theme": "lilac"
+      },
+      {
+        "tag": "motion",
+        "year": "2026",
+        "title": "Kinetic Type",
+        "caption": "Expressive typography & rhythm study",
+        "notes": "Demo artwork — add your motion reel MP4 path in assets/data.json to play it directly here.",
+        "video": "",
+        "poster": "assets/reels/reel-02.jpg",
+        "url": "",
+        "theme": "sand"
+      },
+      {
+        "tag": "campaigns",
+        "year": "2026",
+        "title": "Social Campaign",
+        "caption": "Launch visuals & art direction",
+        "notes": "Demo artwork — showcase seasonal launches, ad creatives, and Instagram campaigns in full frame.",
+        "video": "",
+        "poster": "assets/reels/reel-03.jpg",
+        "url": "",
+        "theme": "cobalt"
+      },
+      {
+        "tag": "packaging",
+        "year": "2026",
+        "title": "Packaging Craft",
+        "caption": "Tactile print finishes & label system",
+        "notes": "Demo artwork — feature unboxing moments, foil details, and shelf mockups.",
+        "video": "",
+        "poster": "assets/reels/reel-04.jpg",
+        "url": "",
+        "theme": "espresso"
+      },
+      {
+        "tag": "branding",
+        "year": "2025",
+        "title": "Visual System",
+        "caption": "Monogram, palette & brand guidelines",
+        "notes": "Demo artwork — add as many reels as you like by duplicating an entry inside showcase.reels.",
+        "video": "",
+        "poster": "assets/reels/reel-05.jpg",
+        "url": "",
+        "theme": "slate"
+      },
+      {
+        "tag": "campaigns",
+        "year": "2025",
+        "title": "Poster Series",
+        "caption": "Print posters, OOH & digital adaptations",
+        "notes": "Demo artwork — supports both MP4 videos and high-res cover images.",
+        "video": "",
+        "poster": "assets/reels/reel-06.jpg",
+        "url": "",
+        "theme": "terracotta"
+      },
+      {
+        "tag": "motion",
+        "year": "2025",
+        "title": "Studio Cut",
+        "caption": "Short-form pacing & visual storytelling",
+        "notes": "Demo artwork — optional Instagram link opens directly from the lightbox panel.",
+        "video": "",
+        "poster": "assets/reels/reel-07.jpg",
+        "url": "",
+        "theme": "sage"
+      },
+      {
+        "tag": "packaging",
+        "year": "2025",
+        "title": "Edition Box",
+        "caption": "Collector packaging & retail display",
+        "notes": "Demo artwork — built to scale effortlessly whether you have 4 reels or 24.",
+        "video": "",
+        "poster": "assets/reels/reel-08.jpg",
+        "url": "",
+        "theme": "ochre"
+      }
+    ]
+  },
+  "built": {
+    "embeds": [
+      {
+        "title": "Interactive 3D Character Rig",
+        "line": "A 45-frame cursor-tracking portrait that zooms straight through the laptop screen into the portfolio story.",
+        "url": "#home",
+        "theme": "warm",
+        "tag": "MOTION / CANVAS",
+        "year": "2026",
+        "links": [
+          { "label": "replay intro", "url": "#home" },
+          { "label": "edit data.json", "url": "assets/data.json" }
+        ]
+      },
+      {
+        "title": "Scroll-Lit Editorial Canvas",
+        "line": "Binary-sized typography that illuminates token-by-token as you scroll, with physics-driven clickable sticker props.",
+        "url": "#about",
+        "theme": "blush",
+        "tag": "INTERACTION / CSS",
+        "year": "2026",
+        "links": [
+          { "label": "jump to about", "url": "#about" }
+        ]
+      },
+      {
+        "title": "Spotlight Showcase Pillars",
+        "line": "Dark-stage podium cards with 3D perspective cursor tilt, gliding spotlights, specular sheen, and rising particles.",
+        "url": "#highlights",
+        "theme": "midnight",
+        "tag": "3D UI / SHADERS",
+        "year": "2026",
+        "links": [
+          { "label": "view showcase", "url": "#highlights" }
+        ]
+      },
+      {
+        "title": "Tactile Postcard Composer",
+        "line": "Write a handwritten note, drop a postage stamp on the corner, and mail your message through a glowing slot.",
+        "url": "#say-hi",
+        "theme": "paper",
+        "tag": "PLAYFUL UX",
+        "year": "2026",
+        "links": [
+          { "label": "open postcard", "url": "#say-hi" }
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "text": "want to make something together? knock on my door, email me at yashb.parmar2001@gmail.com or say hi on instagram, @yash_parmar_01.",
+    "email": "yashb.parmar2001@gmail.com",
+    "instagram": "https://instagram.com/yash_parmar_01",
+    "handle": "@yash_parmar_01"
+  }
+}
